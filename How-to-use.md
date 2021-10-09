@@ -4,8 +4,10 @@ In the detail section is the specific information about possible issues, script 
 The script calculates the respective values for the given time intervals `(eg. given: (1,2); (3,4); need value at x=2. result (2,3))` for each graph. Then it calculates the total average of all the resulted graphs.
 ## Input
 * The input needs to be a file of `.csv` format (it is supported by Excel and other programs). By default the script searches for a `data.csv` file but it might need to be changed in to a differently named file or a path in case some problems occur.
-* Inside the .csv the columns should go one after another without spaces in between. Note that (by default) the decimals should use periods while the columns should be separated by comas (see detail section). The columns should go in pairs of 2 where the first one is the TIME/X value and the second one is the Y value. The fist line is supposed to be occupied a a numeration of the columns and will not be considered.
+* Inside the .csv the columns should go one after another without spaces in between. Note that (by default) the decimals should use periods while the columns should be separated by comas (see detail section). The columns should go in pairs of 2 where the first one is the TIME/X value and the second one is the Y value. The fist row is supposed to be occupied by a numeration of the columns and will not be considered(this can be adjusted).
 * Additionally there are values which are responsible for the "resolution" and the size of the output graph. They must be adjusted inside the script.
 ## Output
-The script crates a "results.csv"
+The script crates a "results.csv". First there is going to be a number of original columns adjusted to the resolution, and the very last one pair is going to be the total average. 
 # Detail
+## Input
+* The needed `times` (or resolution) is how often X-units are called (eg. every 1 min). This must be adjusted in line 67 (on the uploaded version). the `times` list is a full list of all X-values the script should apply the formula to, these values are going to go into the "results.csv" result file. 
