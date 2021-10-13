@@ -10,7 +10,7 @@ The script calculates the respective values for the given time intervals `(eg. g
 The script crates a "results.csv". First there is going to be a number of original columns adjusted to the resolution, and the very last one pair is going to be the total average. 
 # Detail
 ## Input
-* The needed `times` (or resolution) is how often X-units are called (eg. every 1 min). This must be adjusted in line 72 (on the uploaded version). The `times` list is a full list of all X-values the script should apply the formula to, these values are going to go into the "results.csv" result file. Currently there is a generator which makes a list from -50 to 50 (51 excluded) in intervals of 2 (-50,-48,...,48,50). 
+* The needed `times` (or resolution) is how often X-units are called (eg. every 1 min). This must be adjusted in line 72 (on the uploaded version). The `times` list is a full list of all X-values the script should apply the formula to, these values are going to go into the "results.csv" result file. Currently there is a generator which makes a list from -50 to 50 (51 excluded) in intervals of 2 (-50,-48,...,48,50), but any method can be used.
 ```#generate times
 times=[]
 for i in range(-50,51,2):
