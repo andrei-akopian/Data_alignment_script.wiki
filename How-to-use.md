@@ -7,12 +7,14 @@ The script calculates the respective values for the given time intervals `(eg. g
 * Inside the .csv the columns should go one after another without spaces in between. Note that (by default) the decimals should use periods while the columns should be separated by comas (see detail section). The columns should go in pairs of 2 where the first one is the TIME/X value and the second one is the Y value. The fist row is supposed to be occupied by a numeration of the columns and will not be considered(this can be adjusted).
 * Additionally there are values which are responsible for the "resolution" and the size of the output graph. They must be adjusted inside the script.
 ## Output
-The script crates a "results.csv". First there is going to be a number of original columns adjusted to the resolution, and the very last one pair is going to be the total average. 
+The script crates a "results.csv". First there is going to be a number of original columns adjusted to the resolution, and the very LAST pair is going to be the combined average. 
 # Detail
 ## Input
-* The needed `times` (or resolution) is how often X-units are called (eg. every 1 min). This must be adjusted in line 72 (on the uploaded version). The `times` list is a full list of all X-values the script should apply the formula to, these values are going to go into the "results.csv" result file. Currently there is a generator which makes a list from -50 to 50 (51 excluded) in intervals of 2 (-50,-48,...,48,50), but any method can be used.
+* ### Time intervals
+The needed `times` (or resolution) is how frequent X-units are calculated (eg. every 1 min/ x-unit). This must be adjusted in line 72 (on the uploaded version). The `times` list is a the list of all X-values the script should apply the formula to, these values are going to go into the "results.csv" result file. Currently there is a generator which makes a list from -50 to 50 (51 excluded) in intervals of 2 (-50,-48,...,48,50), but any method can be used.
 ```#generate times
 times=[]
 for i in range(-50,51,2):
   times.append(i)
 ```
+* ### Filename/path
