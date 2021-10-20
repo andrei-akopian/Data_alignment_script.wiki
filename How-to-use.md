@@ -18,4 +18,4 @@ for i in range(-50,51,2):
   times.append(i)
 ```
 * ### Filename/path/format
-The name of the .CSV file needed to work with can be adjusted in line !insert. Currently the name is simply "data.csv"(without quotation marks). Filename must be a string, pay attention to how python handles strings, some symbols/combinations might need to be notated specifically (eg. ```\'``` instead of ```'``` )
+The name of the .CSV file needed to work with can be adjusted in line !insert. Currently the name is simply ```data.csv```(without quotation marks). Filename must be a string, pay attention to how python handles strings, some symbols/combinations might need to be notated specifically (eg. ```\'``` instead of ```'``` ). Most likely the whole path must be entered: use hotkeys/other tools to paste it between the quotation marks (eg. ```filename="/Users/me/Documents/data.csv"```)
