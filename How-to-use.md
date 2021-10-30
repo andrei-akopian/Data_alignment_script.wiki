@@ -1,5 +1,5 @@
 # Summary
-In the detail section is the specific information about possible issues, script behaviour and format requirements as well as examples.
+In the detail section is the specific information about possible issues, script behaviour and format requirements. I include an example of a "data.xlsx" file, the same data but in .csv format, and the result file of the same example.
 ## Process
 The script calculates the respective values for the given time intervals `(eg. given: (1,2); (3,4); need value at x=2. result (2,3))` for each graph. Then it calculates the total average of all the resulted graphs.
 ## Input
@@ -10,6 +10,8 @@ The script calculates the respective values for the given time intervals `(eg. g
 The script crates a "results.csv". First there is going to be a number of original columns adjusted to the resolution, and the very LAST pair is going to be the combined average. 
 # Detail
 ## Input
+* ### Column headings/numeration handler
+
 * ### Time intervals
 The needed `times` (or resolution) is how frequent X-units are calculated (eg. every 1 min/ x-unit). This must be adjusted in line 72 (on the uploaded version). The `times` list is a the list of all X-values the script should apply the formula to, these values are going to go into the "results.csv" result file. Currently there is a generator which makes a list from -50 to 50 (51 excluded) in intervals of 2 (-50,-48,...,48,50), but any method can be used.
 ```#generate times
