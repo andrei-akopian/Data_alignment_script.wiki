@@ -9,11 +9,26 @@ The script calculates the respective values for the given time intervals `(eg. g
 ## Output
 The script crates a "results.csv". First there is going to be a number of original columns adjusted to the resolution, and the very LAST pair is going to be the combined average. 
 # Detail
-## Input
+## Inputs/Settings
 * ### Column headings/numeration handler
+_Note that "File structure" section of the wiki covers many other important aspects of the inside of the .csv file._
+
+The code does not consider the first line of the processed .csv file. It expects a column numeration to be there. Here is an example of what it would look like inside the .csv file:
+```
+x1,y1,x2,y2,x3,y3
+1,2,1,3,1,4
+2,2,2,3,2,4
+```
+(Note that on the end of each line there is a "\n", it is not visible in most text editors and the code handels it automatically with no issues. Nothing to worry about.) 
+You can see the numeration present in both provided data.xlsx and data.csv files. Such numeration will also be (and is) present in the result.csv file (see Output section of the wiki page).
+What to do if the your file has a different numeration?
+
+The script doesn't care about what is in the first line, so you can go and add a free(empty) line manually at the top of the .csv file (for files with no numeration). If the file has multiple lines of numeration at the top, ether delete a few manually so only one is left or change the code a little bit(see below). 
+
+How many lines from the top of the incoming .csv file to ignore is determined by the value of the `offset_y` variable in line XX. Just change it to any other integer respectively. Currently it is set to 1 since it has to ignore exactly one line from the top of the file.
 
 * ### Time intervals
-The needed `times` (or resolution) is how frequent X-units are calculated (eg. every 1 min/ x-unit). This must be adjusted in line 72 (on the uploaded version). The `times` list is a the list of all X-values the script should apply the formula to, these values are going to go into the "results.csv" result file. Currently there is a generator which makes a list from -50 to 50 (51 excluded) in intervals of 2 (-50,-48,...,48,50), but any method can be used.
+The needed `times` (or resolution) is how frequent X-units are calculated (eg. every 1 min/ x-unit). This must be adjusted in line XX (on the uploaded version). The `times` list is a the list of all X-values the script should apply the formula to, these values are going to go into the "results.csv" result file. Currently there is a generator which makes a list from -50 to 50 (51 excluded) in intervals of 2 (-50,-48,...,48,50), but any method can be used.
 ```#generate times
 times=[]
 for i in range(-50,51,2):
