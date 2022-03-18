@@ -20,8 +20,8 @@ x1,y1,x2,y2,x3,y3
 2,2,2,3,2,4
 ```
 (Note that on the end of each line there is a "\n", it is not visible in most text editors and the code handels it automatically with no issues. Nothing to worry about.) 
-You can see the numeration present in both provided data.xlsx and data.csv files. Such numeration will also be (and is) present in the result.csv file (see Output section of the wiki page).
-What to do if the your file has a different numeration?
+You can see the x-y numeration is present in both provided data.xlsx and data.csv files. Such numeration will also be (and is) present in the result.csv file (see Output section of the wiki page).
+What to do if your file has a different numeration?
 
 The script doesn't care about what is in the first line, so you can go and add a free(empty) line manually at the top of the .csv file (for files with no numeration). If the file has multiple lines of numeration at the top, ether delete a few manually so only one is left or change the code a little bit(see below). 
 
